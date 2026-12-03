@@ -1,59 +1,20 @@
-<p align="center">
-  <img src="./assets/hero-v2.png" alt="Timur — Python and AI Product Builder" width="100%" />
-</p>
+# Timur
 
-<p align="center">
-  <img src="./assets/typing.svg" alt="Building useful AI products, Telegram experiences, and practical automation" width="100%" />
-</p>
+**Python Backend Developer**
 
-<p align="center">
-  <a href="https://github.com/fertfert">GitHub · @fertfert</a>
-  &nbsp; / &nbsp; Python · AI · Product
-</p>
+I build APIs, data pipelines, and backends for Telegram products.
 
-## About
+## CARTEX
 
-Hey, I’m Timur — a Python / AI Product Builder. I turn practical ideas into software people can use: Telegram bots and Mini Apps, APIs, and automation.
+CARTEX is a Telegram Mini App that helps used-car resellers review vehicle reports and photos before deciding whether a car is worth a closer look. I worked on the Python backend and the pipeline that collects vehicle listings.
 
-My product work includes **CARTEX**, for AI-assisted analysis of used cars, and **AI agents** built around useful workflows. I enjoy taking a problem from a rough idea to a clear, working product.
+**Project stack** · Python, PostgreSQL
 
-## Hackathon results
+## Hackathons
 
-My team and I earned the following placements.
-
-- **1st place** at О! Хакатон 2026
-- **3rd place** at PostCode Challenge 2026
-
-## Selected projects
-
-<p>
-  <img src="./assets/project-cartex-v2.png" alt="CARTEX — AI-assisted used-car analysis" width="100%" />
-</p>
-
-AI-assisted analysis for the used-car market, shaped around clear, useful vehicle insights.
+- **Team result: 1st place** · [O! Hackathon 2026 (Ostrovok)](https://www.content-review.com/articles/77763/) · One Request track. I worked on the Python backend and infrastructure for a travel planner that checks connections between flights, transfers, and hotel check-in.
+- **Team result: 3rd place** · [PostCode Challenge 2026](https://postcodehack.innopolis.university/) · Support request monitoring and categorization track. I contributed to the backend, frontend, and infrastructure for a postal support tool that categorizes requests and finds similar cases.
 
 ## Stack
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fertfert/fertfert/main/assets/stack.svg?v=1526b1d8" alt="Python, aiogram, Flask, React, TypeScript, SQL / NoSQL, and Docker" width="100%" />
-</p>
-
-## GitHub stats
-
-<p align="center">
-  <img src="./assets/github-stats.svg" alt="Public GitHub repositories, stars, and followers" width="100%" />
-</p>
-
-<p align="center"><sub>Public figures · refreshed daily from GitHub</sub></p>
-
-## Contribution trail
-
-<p align="center">
-  <img src="./assets/contribution-snake.svg" alt="GitHub contribution graph, animated as a snake" width="100%" />
-</p>
-
-<p align="center"><sub>The local SVG keeps this section available while GitHub Actions refreshes the contribution animation.</sub></p>
-
-<p align="center">
-  <sub>Built with care · Timur · <a href="https://github.com/fertfert">@fertfert</a></sub>
-</p>
+Python · FastAPI · PostgreSQL · Docker
